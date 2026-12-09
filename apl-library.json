@@ -3,7 +3,7 @@
  "package": "aiodav",
  "version": "1.0.0",
  "title": "مكتبة aiodav للغة APL",
- "description": "مكتبة aiodav للغة APL. كلمات عربية للغة APL تلف حزمة aiodav.",
+ "description": "عميل WebDAV غير متزامن بأسماء عربية: تنزيل الموارد ونسخها وحذفها.",
  "entry": "aiodav_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
